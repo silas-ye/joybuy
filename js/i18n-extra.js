@@ -67,16 +67,16 @@
       hi: 'प्रोफ़ाइल'
     },
     {
-      en: 'Luoyang Jiubei Intelligent Equipment Co., Ltd. is a trading-and-manufacturing exporter in Luoyang, Henan, specialising in custom precision parts. Process R&D, precision machining, quality inspection and worldwide export run in-house.',
+      en: 'Luoyang Joybuy Intelligent Equipment Co., Ltd. is a trading-and-manufacturing exporter in Luoyang, Henan, specialising in custom precision parts. Process R&D, precision machining, quality inspection and worldwide export run in-house.',
       zh: '洛阳九贝智能装备有限公司位于河南洛阳，是工贸一体的出口导向型企业，专业从事精密零件定制加工；工艺研发、精密制造、质量检验与全球出口服务均由自有团队完成。',
-      es: 'Luoyang Jiubei Intelligent Equipment Co., Ltd. es una exportadora de comercio y fabricación en Luoyang, Henan, especializada en piezas de precisión a medida. I+D de procesos, mecanizado, control de calidad y exportación se realizan en casa.',
-      fr: 'Luoyang Jiubei Intelligent Equipment Co., Ltd. est une entreprise exportatrice de négoce et de fabrication à Luoyang, Henan, spécialisée dans les pièces de précision sur mesure. R&D procédés, usinage, contrôle qualité et export sont assurés en interne.',
-      de: 'Luoyang Jiubei Intelligent Equipment Co., Ltd. ist ein exportorientiertes Handels- und Fertigungsunternehmen in Luoyang, Henan, spezialisiert auf kundenspezifische Präzisionsteile. Prozessentwicklung, Fertigung, Qualitätsprüfung und Export erfolgen im Haus.',
-      pt: 'A Luoyang Jiubei Intelligent Equipment Co., Ltd. é uma exportadora de comércio e fabricação em Luoyang, Henan, especializada em peças de precisão sob medida. P&D de processos, usinagem, controlo de qualidade e exportação são internos.',
-      ru: 'Luoyang Jiubei Intelligent Equipment Co., Ltd. — экспортно-производственная компания в Лояне (Хэнань), специализируется на прецизионных деталях по чертежам. Разработка технологии, обработка, контроль качества и экспорт — внутри компании.',
-      ar: 'شركة Luoyang Jiubei Intelligent Equipment Co., Ltd. مُصدِّرة تجارية وصناعية في لويانغ، خنان، متخصصة في قطع الدقة حسب الطلب. تطوير العمليات والتصنيع الدقيق وفحص الجودة والتصدير تتم داخليًا.',
+      es: 'Luoyang Joybuy Intelligent Equipment Co., Ltd. es una exportadora de comercio y fabricación en Luoyang, Henan, especializada en piezas de precisión a medida. I+D de procesos, mecanizado, control de calidad y exportación se realizan en casa.',
+      fr: 'Luoyang Joybuy Intelligent Equipment Co., Ltd. est une entreprise exportatrice de négoce et de fabrication à Luoyang, Henan, spécialisée dans les pièces de précision sur mesure. R&D procédés, usinage, contrôle qualité et export sont assurés en interne.',
+      de: 'Luoyang Joybuy Intelligent Equipment Co., Ltd. ist ein exportorientiertes Handels- und Fertigungsunternehmen in Luoyang, Henan, spezialisiert auf kundenspezifische Präzisionsteile. Prozessentwicklung, Fertigung, Qualitätsprüfung und Export erfolgen im Haus.',
+      pt: 'A Luoyang Joybuy Intelligent Equipment Co., Ltd. é uma exportadora de comércio e fabricação em Luoyang, Henan, especializada em peças de precisão sob medida. P&D de processos, usinagem, controlo de qualidade e exportação são internos.',
+      ru: 'Luoyang Joybuy Intelligent Equipment Co., Ltd. — экспортно-производственная компания в Лояне (Хэнань), специализируется на прецизионных деталях по чертежам. Разработка технологии, обработка, контроль качества и экспорт — внутри компании.',
+      ar: 'شركة Luoyang Joybuy Intelligent Equipment Co., Ltd. مُصدِّرة تجارية وصناعية في لويانغ، خنان، متخصصة في قطع الدقة حسب الطلب. تطوير العمليات والتصنيع الدقيق وفحص الجودة والتصدير تتم داخليًا.',
       ja: '洛陽九貝智能装備有限公司は河南省洛陽市の貿易・製造一体型の輸出企業で、精密部品の受託加工を専門としています。工程開発、精密加工、品質検査、海外輸出まで自社で対応します。',
-      hi: 'Luoyang Jiubei Intelligent Equipment Co., Ltd. लुओयांग, हेनान में स्थित व्यापार एवं निर्माण आधारित निर्यातक है, जो कस्टम सटीक पुर्जों में विशेषज्ञ है। प्रक्रिया अनुसंधान, सटीक मशीनिंग, गुणवत्ता जाँच और वैश्विक निर्यात सब इन-हाउस होता है।'
+      hi: 'Luoyang Joybuy Intelligent Equipment Co., Ltd. लुओयांग, हेनान में स्थित व्यापार एवं निर्माण आधारित निर्यातक है, जो कस्टम सटीक पुर्जों में विशेषज्ञ है। प्रक्रिया अनुसंधान, सटीक मशीनिंग, गुणवत्ता जाँच और वैश्विक निर्यात सब इन-हाउस होता है।'
     },
     {
       en: 'No.1 Hedong Group, Peilou, Jianxi District, Luoyang, Henan',

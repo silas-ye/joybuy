@@ -1,13 +1,13 @@
 window.CARD = {
   "meta": {
-    "version": "1.1.4",
+    "version": "1.1.5",
     "updatedAt": "2026-12-02",
     "themeColor": "#061428"
   },
   "person": {
     "title": "International Sales · Precision Machining",
     "role": "CNC · Turning · Milling",
-    "company": "Luoyang Jiubei Intelligent Equipment Co., Ltd.",
+    "company": "Luoyang Joybuy Intelligent Equipment Co., Ltd.",
     "companyShort": "JOYBUY",
     "department": "International Sales",
     "location": "Luoyang, Henan, China",
@@ -92,7 +92,7 @@ window.CARD = {
     },
     {
       "k": "Entity",
-      "v": "Luoyang Jiubei Intelligent Equipment Co., Ltd."
+      "v": "Luoyang Joybuy Intelligent Equipment Co., Ltd."
     },
     {
       "k": "经验",

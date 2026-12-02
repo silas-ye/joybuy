@@ -3,7 +3,7 @@
 纯静态单页 + PWA。**首次访问后即可断网查看**，扫码即存联系人，支持「添加到主屏幕」像 App 一样打开。
 零后端、零依赖、零 CDN：字体、图标、二维码生成器全部本地托管。
 
-当前内容取自商家的阿里巴巴国际站店铺（Luoyang Jiubei Intelligent Equipment Co., Ltd.）。页面未展示联系人姓名、电话、邮箱、微信，这四项先留空并在页面上显示「待补充」，填进 `js/config.js` 即自动出现。
+当前内容取自商家的阿里巴巴国际站店铺（Luoyang Joybuy Intelligent Equipment Co., Ltd.）。页面未展示联系人姓名、电话、邮箱、微信，这四项先留空并在页面上显示「待补充」，填进 `js/config.js` 即自动出现。
 
 ---
 
