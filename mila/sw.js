@@ -8,8 +8,8 @@
  * 改动页面后：把 VERSION 加一，用户端会出现「发现新版本」按钮。
  * ========================================================================= */
 
-var VERSION = 'v1.3.1';
-var BUILD = '1.3.1';
+var VERSION = 'v1.3.2';
+var BUILD = '1.3.2';
 var SLUG = 'mila';   // 多名片部署时由构建脚本注入（如 'wang'），保证同域下互不覆盖
 /* 本名片自己的目录前缀，同样由构建脚本注入。用来拦住根名片的 SW 接管子名片页面——
    否则子名片慢网时会回落到根名片的 index.html，先闪一下别人的内容。 */
@@ -21,14 +21,14 @@ var ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/style.css?v=1.3.1',
-  './js/config.js?v=1.3.1',
-  './js/i18n-extra.js?v=1.3.1',
-  './js/i18n.js?v=1.3.1',
-  './js/vcard.js?v=1.3.1',
-  './js/qr.js?v=1.3.1',
-  './js/qr-tables.js?v=1.3.1',
-  './js/app.js?v=1.3.1',
+  './css/style.css?v=1.3.2',
+  './js/config.js?v=1.3.2',
+  './js/i18n-extra.js?v=1.3.2',
+  './js/i18n.js?v=1.3.2',
+  './js/vcard.js?v=1.3.2',
+  './js/qr.js?v=1.3.2',
+  './js/qr-tables.js?v=1.3.2',
+  './js/app.js?v=1.3.2',
   './assets/avatar.png',
   './assets/brand-mark.png',
   './assets/logo-mark.svg',
