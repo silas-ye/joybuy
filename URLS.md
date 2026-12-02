@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | `(根)` | Sales Team | https://silas-ye.github.io/joybuy/ |
 | `linda` | Linda | https://silas-ye.github.io/joybuy/linda/ |
+| `mila` | Mila | https://silas-ye.github.io/joybuy/mila/ |
 
 ## 规则
 
