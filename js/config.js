@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "updatedAt": "2026-12-02",
     "themeColor": "#061428"
   },
@@ -120,7 +120,6 @@ window.CARD = {
     "GRINDING"
   ],
   "quote": {
-    "eyebrow": "04 · QUOTE",
     "title": "Send Drawings. Get DFM Feedback & Quote.",
     "lead": "告诉我们材料、公差与数量，我们会回可制造性建议、工艺方案与交期；原型、小批试产与批量生产均可承接。"
   },
