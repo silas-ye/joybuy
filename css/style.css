@@ -776,7 +776,7 @@ a { color: inherit; }
   border: 1px solid var(--line);
   background:
     radial-gradient(90% 120% at 100% 0%, rgba(255, 255, 255, 0.05), transparent 62%),
-    linear-gradient(158deg, rgba(32, 32, 35, 0.92), rgba(12, 12, 14, 0.96) 62%);
+    linear-gradient(158deg, rgba(20, 36, 62, 0.92), rgba(6, 13, 24, 0.96) 62%);
   color: var(--paper);
   display: grid;
   gap: 18px;
