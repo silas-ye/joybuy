@@ -5,6 +5,7 @@
 | 目录 | 姓名 | 网址 |
 | --- | --- | --- |
 | `(根)` | Sales Team | https://silas-ye.github.io/joybuy/ |
+| `linda` | Linda | https://silas-ye.github.io/joybuy/linda/ |
 
 ## 规则
 
