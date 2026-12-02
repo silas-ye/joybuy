@@ -249,6 +249,10 @@
     /* var cta = $('#quoteCta'); 按需求不再渲染按钮 */
     if (!grid) return;
 
+    /* 构建时已把四格静态写进 HTML（首屏不用等 JS）。这里清空后重建，
+       保证脚本生效后是同一份数据、不会出现两份卡片。 */
+    grid.innerHTML = '';
+
     var c = CARD.contact || {};
     var wa = c.whatsapp || {};
     var tel = c.phone || {};

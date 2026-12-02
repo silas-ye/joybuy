@@ -17,6 +17,7 @@
 
 import datetime
 import json
+from urllib.parse import urlparse
 import os
 import re
 import shutil
@@ -146,13 +147,98 @@ def sync_version(target, version):
         fh.write(js)
 
 
-def inject_slug(target, slug):
+def inject_slug(target, slug, site_path='/'):
     path = os.path.join(target, 'sw.js')
     with open(path, encoding='utf-8') as fh:
         text = fh.read()
     text = re.sub(r"var SLUG = '[^']*';", "var SLUG = '%s';" % slug, text, count=1)
+    # 每张名片只管自己目录下的请求，避免根名片的 SW 接管子名片页面
+    base = site_path + (slug + '/' if slug else '')
+    text = re.sub(r"var BASE = '[^']*';", "var BASE = '%s';" % base, text, count=1)
     with open(path, 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(text)
+
+
+def bake_identity(target, card, defaults, is_root):
+    """把姓名/职位/公司直接写进静态 HTML。
+
+    不这么做的话，首屏渲染的是模板里的 "Sales Team"，要等 config.js 解析完
+    JS 才换成真人——慢网下这段"先闪一下别人"会很明显。
+    """
+    path = os.path.join(target, 'index.html')
+    with open(path, encoding='utf-8') as fh:
+        html = fh.read()
+
+    person = dict(defaults['person'])
+    person.update({k: v for k, v in card.items() if k in ('name', 'title', 'role', 'company')})
+
+    def put(bind, value):
+        nonlocal html
+        if not value:
+            return
+        html = re.sub(
+            r'(data-bind="%s"[^>]*>)(.*?)(<)' % re.escape(bind),
+            lambda m: m.group(1) + value + m.group(3),
+            html, count=1, flags=re.S)
+
+    put('person.name', card.get('name'))
+    put('person.title', person.get('title'))
+    put('person.role', person.get('role'))
+    put('person.company', person.get('company'))
+
+    if not is_root:
+        name = card.get('name') or ''
+        html = re.sub(r'<title>.*?</title>',
+                      '<title>%s — %s 电子名片</title>' % (name, person.get('company')),
+                      html, count=1, flags=re.S)
+        html = re.sub(r'(<meta property="og:title" content=")[^"]*(")',
+                      lambda m: m.group(1) + name + ' — ' + person.get('company') + m.group(2),
+                      html, count=1)
+        html = html.replace('alt="JOYBUY 销售团队头像"', 'alt="%s"' % name)
+
+    # 四格联系方式也静态写进来：否则首屏右半边是空白，要等 app.js 才长出来。
+    # 用 marker 包住内容，重新构建时才能覆盖上一次写入的卡片（模板本身也带这层壳）。
+    cards_html = bake_contact_cards(card, defaults)
+    html = re.sub(r'<!--bake:start-->.*?<!--bake:end-->',
+                  '<!--bake:start-->' + cards_html + '<!--bake:end-->',
+                  html, count=1, flags=re.S)
+    if '<!--bake:start-->' not in html:
+        html = html.replace('<div class="quote__cards" id="quoteCards"></div>',
+                            '<div class="quote__cards" id="quoteCards">' + cards_html + '</div>')
+
+    with open(path, 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write(html)
+
+
+def bake_contact_cards(card, defaults):
+    """按 app.js 的结构生成四格静态标记（脚本运行后会被同样内容重建）。"""
+    def esc(s):
+        return (str(s).replace('&', '&amp;').replace('<', '&lt;')
+                .replace('>', '&gt;').replace('"', '&quot;'))
+
+    phone = card.get('phone') or ''
+    rows = [
+        ('WHATSAPP', 'wa', card.get('whatsapp') or '', False),
+        ('WECHAT', 'chat', card.get('wechat') or '', False),
+        ('EMAIL', 'mail', card.get('email') or '', True),   # 邮箱最长，小屏独占一行
+        ('PHONE / CALL', 'phone', phone, False),
+    ]
+
+    out = []
+    for label, icon_id, value, full in rows:
+        todo = not value
+        cls = 'qcard' + (' qcard--full' if full else '') + (' qcard--todo' if todo else '')
+        copy_title = '待补充，暂无可复制内容' if todo else '复制 ' + label
+        copy = ('<button class="qcard__copy" type="button"%s title="%s" aria-label="%s"%s>'
+                '<svg class="icon" aria-hidden="true"><use href="#i-copy" xlink:href="#i-copy"></use></svg>'
+                '</button>') % (' disabled' if todo else '', copy_title, copy_title,
+                                '' if todo else ' data-copy="%s"' % esc(value))
+        out.append(
+            '<article class="%s"><div class="qcard__head">'
+            '<span class="qcard__label">%s</span>%s</div>'
+            '<p class="qcard__value">%s</p></article>'
+            % (cls, label, copy, '待补充' if todo else esc(value)))
+    return ''.join(out)
 
 
 def inject_noindex(target):
@@ -181,11 +267,11 @@ def apply_avatar(target, card):
     shutil.copy2(src, dst)
 
 
-def render_card(target, card, defaults, site_url, version, updated, is_root):
+def render_card(target, card, defaults, site_url, version, updated, is_root, site_path='/'):
     sync_version(target, version)
     with open(os.path.join(target, 'js', 'config.js'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(build_config(card, defaults, site_url, version, updated))
-    inject_slug(target, (card.get('slug') or '').strip())
+    inject_slug(target, (card.get('slug') or '').strip(), site_path)
     write_manifest(target, card, defaults['person']['companyShort'], is_root)
     apply_avatar(target, card)
     if not is_root:
@@ -287,6 +373,10 @@ def main():
         sys.exit(1)
 
     origin = spec['site']['origin']
+    # 站点部署路径（如 /joybuy/），给每张名片的 SW 圈定管辖范围
+    site_path = (urlparse(origin).path or '/')
+    if not site_path.endswith('/'):
+        site_path += '/'
     version = spec['site']['version']
     updated = datetime.date.today().isoformat()
     defaults = spec['defaults']
@@ -315,7 +405,8 @@ def main():
         if not (publish and is_root):
             copy_template(target, avoid_dirs - {slug})
 
-        render_card(target, card, defaults, site_url, version, updated, is_root)
+        bake_identity(target, card, defaults, is_root)
+        render_card(target, card, defaults, site_url, version, updated, is_root, site_path)
         for alias in card.get('aliases') or []:
             write_redirect(out_root, alias, slug)
         rows.append((slug, card['name'], site_url))
