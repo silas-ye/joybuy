@@ -924,7 +924,7 @@ a { color: inherit; }
   width: 14px;
   height: 14px;
   fill: none;
-  stroke: #ff5a1f;
+  stroke: #e7dcc2;
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -943,10 +943,10 @@ a { color: inherit; }
   width: 26px;
   height: 26px;
   padding: 0;
-  border: 1px solid rgba(237, 227, 204, 0.42);
+  border: 1px solid rgba(237, 227, 204, 0.58);
   border-radius: 7px;
-  background: rgba(237, 227, 204, 0.10);
-  color: rgba(255, 106, 55, 0.95);
+  background: rgba(237, 227, 204, 0.15);
+  color: #ede3cc;
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
@@ -962,9 +962,9 @@ a { color: inherit; }
 }
 
 .qcard__copy:hover {
-  background: #ff5a1f;
-  border-color: #ff5a1f;
-  color: #fff;
+  background: #ede3cc;
+  border-color: #ede3cc;
+  color: #10131a;
 }
 
 .qcard__copy:active { transform: translateY(1px); }
@@ -1006,10 +1006,10 @@ a { color: inherit; }
   transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
-.mini:hover { border-color: #ff5a1f; color: #c8410b; }
+.mini:hover { border-color: rgba(237, 227, 204, 0.75); color: #ede3cc; }
 
-.mini--solid { background: #ff5a1f; border-color: #ff5a1f; color: #fff; }
-.mini--solid:hover { background: #e64d12; border-color: #e64d12; color: #fff; }
+.mini--solid { background: #ede3cc; border-color: #ede3cc; color: #10131a; }
+.mini--solid:hover { background: #ddcfae; border-color: #ddcfae; color: #10131a; }
 
 /* 未填写时的占位卡：保留版式，但不假装有联系方式 */
 .qcard--todo {
