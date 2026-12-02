@@ -27,13 +27,13 @@
 }
 
 :root {
-  --ink: #0a0a0b;
-  --ink-2: #1a1a1c;
-  --ink-3: #232326;
+  --ink: #061428;
+  --ink-2: #0b1c33;
+  --ink-3: #12233d;
   --paper: #f2eee6;
   --paper-dim: rgba(242, 238, 230, 0.44);
-  --orange: #f7550c;
-  --orange-soft: rgba(247, 85, 12, 0.14);
+  --orange: #ff7a18;
+  --orange-soft: rgba(255, 122, 24, 0.14);
   --line: rgba(242, 238, 230, 0.11);
 
   --display: 'Barlow Condensed', 'Bahnschrift SemiCondensed', 'Arial Narrow', system-ui, sans-serif;
@@ -59,8 +59,8 @@ body {
   font-size: 14px;
   line-height: 1.5;
   background:
-    radial-gradient(920px 520px at 82% -12%, rgba(247, 85, 12, 0.18), transparent 62%),
-    radial-gradient(680px 460px at -6% 14%, rgba(255, 122, 69, 0.06), transparent 58%),
+    radial-gradient(920px 520px at 82% -12%, rgba(255, 122, 24, 0.18), transparent 62%),
+    radial-gradient(680px 460px at -6% 14%, rgba(96, 156, 255, 0.055), transparent 58%),
     var(--ink);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -175,7 +175,7 @@ a { color: inherit; }
 
 .net[data-online='false'] .net__dot {
   background: var(--orange);
-  box-shadow: 0 0 0 3px rgba(247, 85, 12, 0.16);
+  box-shadow: 0 0 0 3px rgba(255, 122, 24, 0.16);
 }
 
 .net[data-online='false'] #netText { color: var(--orange); }
@@ -202,7 +202,7 @@ a { color: inherit; }
   border: 1px solid rgba(242, 238, 230, 0.13);
   border-radius: 22px;
   background:
-    linear-gradient(158deg, rgba(32, 32, 35, 0.96), rgba(10, 10, 11, 0.98) 62%),
+    linear-gradient(158deg, rgba(20, 36, 62, 0.96), rgba(5, 11, 20, 0.98) 62%),
     var(--ink-2);
   box-shadow: var(--shadow-card);
   overflow: hidden;
@@ -214,7 +214,7 @@ a { color: inherit; }
   position: absolute;
   inset: 0 0 auto 0;
   height: 2px;
-  background: linear-gradient(90deg, var(--orange), rgba(247, 85, 12, 0.06) 68%);
+  background: linear-gradient(90deg, var(--orange), rgba(255, 122, 24, 0.06) 68%);
 }
 
 .card__texture {
@@ -265,8 +265,8 @@ a { color: inherit; }
   border-radius: 50%;
   padding: 0;
   background: var(--ink-3);
-  border: 1px solid rgba(247, 85, 12, 0.55);
-  box-shadow: 0 0 0 1px rgba(242, 238, 230, 0.07), 0 14px 34px -18px rgba(247, 85, 12, 0.75);
+  border: 1px solid rgba(255, 122, 24, 0.55);
+  box-shadow: 0 0 0 1px rgba(242, 238, 230, 0.07), 0 14px 34px -18px rgba(255, 122, 24, 0.75);
 }
 
 .ident__stamp {
@@ -317,15 +317,15 @@ a { color: inherit; }
 
 .langbar__btn:hover,
 .langbar__btn[aria-expanded='true'] {
-  border-color: rgba(247, 85, 12, 0.55);
-  background: rgba(247, 85, 12, 0.1);
+  border-color: rgba(255, 122, 24, 0.55);
+  background: rgba(255, 122, 24, 0.1);
 }
 
 .langbar__icon {
   width: 13px;
   height: 13px;
   fill: none;
-  stroke: rgba(247, 85, 12, 0.95);
+  stroke: rgba(255, 122, 24, 0.95);
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -352,7 +352,7 @@ a { color: inherit; }
   padding: 7px;
   border: 1px solid rgba(242, 238, 230, 0.14);
   border-radius: 14px;
-  background: linear-gradient(180deg, #1c1915, #12100d);
+  background: linear-gradient(180deg, #16263d, #0b1626);
   box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(0, 0, 0, 0.35);
 }
 
@@ -378,7 +378,7 @@ a { color: inherit; }
 .langmenu__item:hover { background: rgba(242, 238, 230, 0.07); color: #fff; }
 
 .langmenu__item:focus-visible {
-  outline: 2px solid rgba(247, 85, 12, 0.7);
+  outline: 2px solid rgba(255, 122, 24, 0.7);
   outline-offset: -2px;
 }
 
@@ -390,7 +390,7 @@ a { color: inherit; }
 }
 
 .langmenu__item.is-active {
-  background: rgba(247, 85, 12, 0.16);
+  background: rgba(255, 122, 24, 0.16);
   color: #ff8a5c;
 }
 
@@ -413,7 +413,7 @@ a { color: inherit; }
   color: var(--paper-dim);
 }
 
-.eyebrow span { color: rgba(247, 85, 12, 0.8); }
+.eyebrow span { color: rgba(255, 122, 24, 0.8); }
 
 .ident__name {
   margin: 0;
@@ -474,14 +474,14 @@ a { color: inherit; }
   transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease, color 0.18s ease;
 }
 
-.btn:hover { background: rgba(247, 85, 12, 0.1); border-color: rgba(247, 85, 12, 0.45); }
+.btn:hover { background: rgba(255, 122, 24, 0.1); border-color: rgba(255, 122, 24, 0.45); }
 .btn:active { transform: translateY(1px); }
 
 .btn--primary {
   background: var(--orange);
   border-color: var(--orange);
   color: #14110d;
-  box-shadow: 0 14px 28px -16px rgba(247, 85, 12, 0.95);
+  box-shadow: 0 14px 28px -16px rgba(255, 122, 24, 0.95);
 }
 
 .btn--primary:hover { background: #ff6f3c; border-color: #ff6f3c; }
@@ -524,13 +524,13 @@ a { color: inherit; }
 /* 数据条区域统一橙色：按钮文字与图标跟随 */
 .stats-row__action .btn {
   color: var(--orange);
-  border-color: rgba(247, 85, 12, 0.38);
-  background: rgba(247, 85, 12, 0.06);
+  border-color: rgba(255, 122, 24, 0.38);
+  background: rgba(255, 122, 24, 0.06);
 }
 
 .stats-row__action .btn:hover {
-  border-color: rgba(247, 85, 12, 0.7);
-  background: rgba(247, 85, 12, 0.12);
+  border-color: rgba(255, 122, 24, 0.7);
+  background: rgba(255, 122, 24, 0.12);
 }
 
 @media (max-width: 640px) {
@@ -587,7 +587,7 @@ a { color: inherit; }
 .strip__track span::after {
   content: '·';
   margin: 0 13px;
-  color: rgba(247, 85, 12, 0.6);
+  color: rgba(255, 122, 24, 0.6);
 }
 
 /* ============================ 面板 ============================ */
@@ -721,7 +721,7 @@ a { color: inherit; }
 
 .chips li {
   padding: 6px 11px;
-  border: 1px solid rgba(247, 85, 12, 0.30);
+  border: 1px solid rgba(255, 122, 24, 0.30);
   border-radius: 999px;
   background: rgba(242, 238, 230, 0.055);
   font-family: var(--display);
@@ -732,8 +732,8 @@ a { color: inherit; }
 }
 
 .chips li:first-child {
-  background: rgba(247, 85, 12, 0.08);
-  border-color: rgba(247, 85, 12, 0.46);
+  background: rgba(255, 122, 24, 0.08);
+  border-color: rgba(255, 122, 24, 0.46);
   color: var(--orange);
 }
 
@@ -803,7 +803,7 @@ a { color: inherit; }
 .quote > * { position: relative; z-index: 1; }
 
 .eyebrow--onfill { color: var(--orange); }
-.eyebrow--onfill span { color: rgba(247, 85, 12, 0.55); }
+.eyebrow--onfill span { color: rgba(255, 122, 24, 0.55); }
 
 .quote__title {
   margin: 0 0 14px;
@@ -881,7 +881,7 @@ a { color: inherit; }
   padding: 12px 13px 13px;
   border: 1px solid rgba(242, 238, 230, 0.08);
   border-radius: 10px;
-  background: linear-gradient(165deg, rgba(52, 52, 56, 0.94), rgba(14, 14, 16, 0.97));
+  background: linear-gradient(165deg, rgba(26, 44, 74, 0.94), rgba(6, 13, 24, 0.97));
   box-shadow: inset 0 1px 0 rgba(242, 238, 230, 0.07), 0 16px 32px -26px #000;
 }
 
@@ -943,9 +943,9 @@ a { color: inherit; }
   width: 26px;
   height: 26px;
   padding: 0;
-  border: 1px solid rgba(247, 85, 12, 0.42);
+  border: 1px solid rgba(255, 122, 24, 0.42);
   border-radius: 7px;
-  background: rgba(247, 85, 12, 0.10);
+  background: rgba(255, 122, 24, 0.10);
   color: rgba(255, 106, 55, 0.95);
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
@@ -1013,7 +1013,7 @@ a { color: inherit; }
 
 /* 未填写时的占位卡：保留版式，但不假装有联系方式 */
 .qcard--todo {
-  background: linear-gradient(165deg, rgba(52, 52, 56, 0.94), rgba(14, 14, 16, 0.97));
+  background: linear-gradient(165deg, rgba(26, 44, 74, 0.94), rgba(6, 13, 24, 0.97));
   border: 1px solid rgba(242, 238, 230, 0.08);
   box-shadow: inset 0 1px 0 rgba(242, 238, 230, 0.07), 0 16px 32px -26px #000;
 }
@@ -1126,8 +1126,8 @@ a { color: inherit; }
 
 .field__input:focus {
   outline: none;
-  border-color: rgba(247, 85, 12, 0.75);
-  background: rgba(247, 85, 12, 0.06);
+  border-color: rgba(255, 122, 24, 0.75);
+  background: rgba(255, 122, 24, 0.06);
 }
 
 .editor__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
@@ -1142,7 +1142,7 @@ a { color: inherit; }
 .editor__note code {
   font-family: ui-monospace, Consolas, monospace;
   font-size: 10px;
-  color: rgba(247, 85, 12, 0.8);
+  color: rgba(255, 122, 24, 0.8);
 }
 
 @media (min-width: 560px) {
@@ -1215,7 +1215,7 @@ a { color: inherit; }
   z-index: 60;
   max-width: calc(100% - 28px);
   padding: 11px 15px;
-  border: 1px solid rgba(247, 85, 12, 0.42);
+  border: 1px solid rgba(255, 122, 24, 0.42);
   border-radius: 10px;
   background: rgba(24, 21, 17, 0.97);
   color: var(--paper);
@@ -1234,7 +1234,7 @@ a { color: inherit; }
 .noscript {
   margin-top: 16px;
   padding: 12px 14px;
-  border: 1px dashed rgba(247, 85, 12, 0.4);
+  border: 1px dashed rgba(255, 122, 24, 0.4);
   border-radius: 10px;
   font-size: 12px;
   color: var(--paper-dim);

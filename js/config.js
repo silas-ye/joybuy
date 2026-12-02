@@ -1,8 +1,8 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "updatedAt": "2026-12-02",
-    "themeColor": "#0A0A0B"
+    "themeColor": "#061428"
   },
   "person": {
     "title": "International Sales · Plastic Raw Materials",
