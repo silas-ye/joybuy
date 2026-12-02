@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.1.9",
+    "version": "1.1.10",
     "updatedAt": "2026-12-02",
     "themeColor": "#061428"
   },
@@ -76,7 +76,7 @@ window.CARD = {
   "facts": [
     {
       "k": "基地",
-      "v": "No.1 Hedong Group, Peilou, Jianxi District, Luoyang, Henan"
+      "v": "No.1 Hedong Group, Peilou Community, Hanguan Subdistrict, Xin'an County, Luoyang, Henan"
     },
     {
       "k": "团队",

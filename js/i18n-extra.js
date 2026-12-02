@@ -79,16 +79,16 @@
       hi: 'Luoyang Joybuy Intelligent Equipment Co., Ltd. लुओयांग, हेनान में स्थित व्यापार एवं निर्माण आधारित निर्यातक है, जो कस्टम सटीक पुर्जों में विशेषज्ञ है। प्रक्रिया अनुसंधान, सटीक मशीनिंग, गुणवत्ता जाँच और वैश्विक निर्यात सब इन-हाउस होता है।'
     },
     {
-      en: 'No.1 Hedong Group, Peilou, Jianxi District, Luoyang, Henan',
-      zh: '河南省洛阳市涧西区淮南街道裴楼社区河东集团 1 号',
-      es: 'N.º 1, Grupo Hedong, Peilou, distrito de Jianxi, Luoyang, Henan',
-      fr: 'N° 1, groupe Hedong, Peilou, district de Jianxi, Luoyang, Henan',
-      de: 'Nr. 1, Hedong-Gruppe, Peilou, Stadtbezirk Jianxi, Luoyang, Henan',
-      pt: 'N.º 1, Grupo Hedong, Peilou, distrito de Jianxi, Luoyang, Henan',
-      ru: '№ 1, группа Hedong, Пэйлоу, район Цзяньси, Лоян, Хэнань',
-      ar: 'رقم 1، مجموعة هيدونغ، بييلو، حي جيانشي، لويانغ، خنان',
-      ja: '河南省洛陽市澗西区裴楼社区 河東集団1号',
-      hi: 'नं. 1, हेडोंग ग्रुप, पेइलो, जियान्शी जिला, लुओयांग, हेनान'
+      en: 'No.1 Hedong Group, Peilou Community, Hanguan Subdistrict, Xin\'an County, Luoyang, Henan',
+      zh: '河南省洛阳市新安县汉关街道牌楼社区河东组 1 号',
+      es: 'N.º 1, Grupo Hedong, comunidad de Peilou, subdistrito de Hanguan, condado de Xin\'an, Luoyang, Henan',
+      fr: 'N° 1, groupe Hedong, communauté de Peilou, sous-district de Hanguan, comté de Xin\'an, Luoyang, Henan',
+      de: 'Nr. 1, Hedong-Gruppe, Gemeinde Peilou, Unterbezirk Hanguan, Kreis Xin\'an, Luoyang, Henan',
+      pt: 'N.º 1, Grupo Hedong, comunidade de Peilou, subdistrito de Hanguan, condado de Xin\'an, Luoyang, Henan',
+      ru: '№ 1, группа Hedong, община Пэйлоу, район Ханьгуань, уезд Синьань, Лоян, Хэнань',
+      ar: 'رقم 1، مجموعة هيدونغ، مجتمع بييلو، حي هانغوان، مقاطعة شينآن، لويانغ، خنان',
+      ja: '河南省洛陽市新安県漢関街道牌楼社区河東組1号',
+      hi: 'नं. 1, हेडोंग ग्रुप, पेइलौ समुदाय, हानगुआन उपजिला, शिनआन काउंटी, लुओयांग, हेनान'
     },
     {
       en: 'Integrated trade & manufacturing · R&D, QA and export team',
