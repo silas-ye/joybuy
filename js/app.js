@@ -404,7 +404,16 @@
   /* ---------------- PWA / Service Worker ---------------- */
   function setSwText(text) {
     var node = $('#swText');
-    if (node) node.textContent = text;
+    if (!node) return;
+    node.textContent = text;
+    /* 这行是运行时写入的，语言切换要能翻到它：登记原文后立即按当前语言替换 */
+    var tn = node.firstChild;
+    if (!tn || !tn.nodeValue.trim()) return;
+    originalTexts.set(tn, text);
+    var code = document.documentElement.lang || 'zh';
+    var base = (window.I18N && window.I18N.dict[code]) || {};
+    var extra = (window.I18N && window.I18N.extra && window.I18N.extra[code]) || {};
+    tn.nodeValue = extra[text] || base[text] || text;
   }
 
   function showUpdate(worker) {

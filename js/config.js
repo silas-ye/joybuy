@@ -1,18 +1,18 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.10",
+    "version": "1.1.3",
     "updatedAt": "2026-12-02",
     "themeColor": "#061428"
   },
   "person": {
-    "title": "International Sales · Plastic Raw Materials",
-    "role": "PP · PE · PS · ABS",
-    "company": "Luoyang Joybuy Intelligent Equipment Co., Ltd.",
+    "title": "International Sales · Precision Machining",
+    "role": "CNC · Turning · Milling",
+    "company": "Luoyang Jiubei Intelligent Equipment Co., Ltd.",
     "companyShort": "JOYBUY",
     "department": "International Sales",
     "location": "Luoyang, Henan, China",
     "timezone": "GMT+8",
-    "bio": "我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。",
+    "bio": "洛阳九贝智能装备有限公司位于河南洛阳，是工贸一体的出口导向型企业，专业从事精密零件定制加工；工艺研发、精密制造、质量检验与全球出口服务均由自有团队完成。",
     "name": "Sales Team",
     "familyName": "Team",
     "givenName": "Sales",
@@ -36,93 +36,93 @@ window.CARD = {
     {
       "icon": "globe",
       "label": "主营 / Main Lines",
-      "value": "PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）"
+      "value": "Aluminium · Titanium · Stainless steel · Tool steel · Copper"
     },
     {
       "icon": "check",
       "label": "定制 / Customization",
-      "value": "定制配方 · OEM / ODM"
+      "value": "Build-to-print · DFM review · OEM / ODM"
     },
     {
       "icon": "truck",
       "label": "交付 / Delivery",
-      "value": "T/T · L/C · Escrow · FOB / CIF / EXW"
+      "value": "Prototype → pilot run → mass production"
     },
     {
       "icon": "box",
       "label": "品类 / Range",
-      "value": "PS · PVC · PET · PC · POM · EVA · SBS · POE"
+      "value": "CNC machined · Milled · Turned · Automation parts"
     },
     {
       "icon": "chat",
       "label": "服务 / Service",
-      "value": "一站式采购 · 技术咨询 · 样品寄送 · 专业支持"
+      "value": "Drawing review · Customs docs · Traceability · Compliance"
     }
   ],
   "stats": [
     {
-      "value": "2022",
-      "label": "成立年份"
+      "value": "12",
+      "label": "年出口经验"
     },
     {
       "value": "80+",
       "label": "出口国家"
     },
     {
-      "value": "1200+",
-      "label": "塑料品类"
+      "value": "ISO 9001",
+      "label": "质量体系"
     }
   ],
   "facts": [
     {
       "k": "基地",
-      "v": "Luoyang 30,000–50,000 m² plant"
+      "v": "No.1 Hedong Group, Peilou, Jianxi District, Luoyang, Henan"
     },
     {
       "k": "团队",
-      "v": "301–500 staff · in-house R&D · 5–10 QA/QC"
+      "v": "Integrated trade & manufacturing · R&D, QA and export team"
     },
     {
       "k": "车间",
-      "v": "Class 100k cleanroom"
+      "v": "Turning · Milling · Drilling · Boring · Grinding + finishing"
     },
     {
       "k": "认证",
-      "v": "ISO 9001 / 14001 / OHSAS 18001 / 22000 (Intertek)"
+      "v": "ISO 9001 quality management system"
     },
     {
-      "k": "主体 / Entity",
-      "v": "Luoyang Joybuy Intelligent Equipment Co., Ltd."
+      "k": "Entity",
+      "v": "Luoyang Jiubei Intelligent Equipment Co., Ltd."
     },
     {
       "k": "经验",
-      "v": "Since 2022 · 3+ years polymer export"
+      "v": "12 years in international trade & export"
     }
   ],
   "badges": [
-    "INTERTEK VERIFIED",
-    "ISO 9001 · 14001",
-    "IMDG COMPLIANT",
-    "TRADE ASSURANCE"
+    "ISO 9001 CERTIFIED",
+    "12 YRS EXPORT",
+    "DFM REVIEW",
+    "80+ COUNTRIES"
   ],
   "capabilities": [
-    "PP",
-    "PE",
-    "PS",
-    "ABS",
-    "PVC",
-    "PET",
-    "PC",
+    "ALUMINIUM",
+    "TITANIUM",
+    "STAINLESS",
+    "TOOL STEEL",
+    "COPPER",
     "POM",
-    "EVA",
-    "SBS",
-    "POE",
-    "Custom Compound"
+    "PEEK",
+    "NYLON",
+    "TURNING",
+    "MILLING",
+    "DRILLING",
+    "GRINDING"
   ],
   "quote": {
     "eyebrow": "04 · QUOTE",
-    "title": "Request a Quote & Loading Plan.",
-    "lead": "告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。"
+    "title": "Send Drawings. Get DFM Feedback & Quote.",
+    "lead": "告诉我们材料、公差与数量，我们会回可制造性建议、工艺方案与交期；原型、小批试产与批量生产均可承接。"
   },
   "site": {
     "url": "https://silas-ye.github.io/joybuy/"

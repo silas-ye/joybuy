@@ -1393,8 +1393,9 @@ a { color: inherit; }
 [dir='rtl'] .hero__role em,
 [dir='rtl'] .qcard__value,
 [dir='rtl'] .row__value,
-[dir='rtl'] .badges li,
-[dir='rtl'] .chips li {
+[dir='rtl'] .badges span,
+[dir='rtl'] .chips li,
+[dir='rtl'] .ident__stamp {
   direction: ltr;
   unicode-bidi: isolate;
 }
