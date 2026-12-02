@@ -523,6 +523,121 @@
       es: 'Producción a medida', fr: 'Production sur mesure', de: 'Kundenfertigung',
       pt: 'Produção sob medida', ru: 'Изготовление под заказ',
       ar: 'إنتاج حسب الطلب', ja: '受託生産', hi: 'कस्टम उत्पादन'
+    },
+    {
+      en: 'This card is protected',
+      zh: '这是一个受保护的电子名片',
+      es: 'Esta tarjeta está protegida',
+      fr: 'Cette carte est protégée',
+      de: 'Diese Karte ist geschützt',
+      pt: 'Este cartão está protegido',
+      ru: 'Эта карточка защищена',
+      ar: 'هذه البطاقة محمية',
+      ja: 'この名刺は保護されています',
+      hi: 'यह कार्ड सुरक्षित है'
+    },
+    {
+      en: 'Enter the access password',
+      zh: '请输入访问密码',
+      es: 'Introduzca la contraseña de acceso',
+      fr: 'Saisissez le mot de passe d\'accès',
+      de: 'Zugangspasswort eingeben',
+      pt: 'Introduza a palavra-passe de acesso',
+      ru: 'Введите пароль доступа',
+      ar: 'أدخل كلمة مرور الوصول',
+      ja: 'アクセスパスワードを入力',
+      hi: 'एक्सेस पासवर्ड दर्ज करें'
+    },
+    {
+      en: 'Access password',
+      zh: '访问密码',
+      es: 'Contraseña de acceso',
+      fr: 'Mot de passe d\'accès',
+      de: 'Zugangspasswort',
+      pt: 'Palavra-passe de acesso',
+      ru: 'Пароль доступа',
+      ar: 'كلمة مرور الوصول',
+      ja: 'アクセスパスワード',
+      hi: 'एक्सेस पासवर्ड'
+    },
+    {
+      en: 'Unlock',
+      zh: '解锁查看',
+      es: 'Desbloquear',
+      fr: 'Déverrouiller',
+      de: 'Entsperren',
+      pt: 'Desbloquear',
+      ru: 'Открыть',
+      ar: 'فتح',
+      ja: 'ロック解除',
+      hi: 'अनलॉक करें'
+    },
+    {
+      en: 'Please enter the password',
+      zh: '请输入密码',
+      es: 'Introduzca la contraseña',
+      fr: 'Veuillez saisir le mot de passe',
+      de: 'Bitte Passwort eingeben',
+      pt: 'Introduza a palavra-passe',
+      ru: 'Введите пароль',
+      ar: 'يرجى إدخال كلمة المرور',
+      ja: 'パスワードを入力してください',
+      hi: 'कृपया पासवर्ड दर्ज करें'
+    },
+    {
+      en: 'Incorrect password, please try again',
+      zh: '密码不正确，请重试',
+      es: 'Contraseña incorrecta, inténtelo de nuevo',
+      fr: 'Mot de passe incorrect, réessayez',
+      de: 'Falsches Passwort, bitte erneut versuchen',
+      pt: 'Palavra-passe incorreta, tente novamente',
+      ru: 'Неверный пароль, попробуйте снова',
+      ar: 'كلمة المرور غير صحيحة، حاول مرة أخرى',
+      ja: 'パスワードが違います。もう一度お試しください',
+      hi: 'पासवर्ड गलत है, कृपया पुनः प्रयास करें'
+    },
+    {
+      en: 'Unlocked for this tab only',
+      zh: '已解锁，本页仅在当前标签页有效',
+      es: 'Desbloqueado solo en esta pestaña',
+      fr: 'Déverrouillé pour cet onglet uniquement',
+      de: 'Nur für diesen Tab entsperrt',
+      pt: 'Desbloqueado apenas neste separador',
+      ru: 'Открыто только в этой вкладке',
+      ar: 'تم الفتح لهذا التبويب فقط',
+      ja: 'このタブでのみ解除されました',
+      hi: 'केवल इस टैब के लिए अनलॉक'
+    },
+    {
+      en: 'No password hash configured — add config.lock.hash first',
+      zh: '未配置密码哈希，请先写入 config.lock.hash',
+      es: 'No hay hash de contraseña configurado — añada config.lock.hash',
+      fr: 'Aucun hash de mot de passe configuré — ajoutez config.lock.hash',
+      de: 'Kein Passwort-Hash konfiguriert — bitte config.lock.hash setzen',
+      pt: 'Nenhum hash de palavra-passe configurado — adicione config.lock.hash',
+      ru: 'Хеш пароля не задан — укажите config.lock.hash',
+      ar: 'لا يوجد تجزئة لكلمة المرور — أضف config.lock.hash',
+      ja: 'パスワードハッシュ未設定 — config.lock.hash を設定してください',
+      hi: 'पासवर्ड हैश सेट नहीं है — config.lock.hash जोड़ें'
+    },
+    {
+      en: 'PROTECTED CARD',
+      zh: '受保护名片',
+      es: 'TARJETA PROTEGIDA',
+      fr: 'CARTE PROTÉGÉE',
+      de: 'GESCHÜTZTE KARTE',
+      pt: 'CARTÃO PROTEGIDO',
+      ru: 'ЗАЩИЩЁННАЯ КАРТОЧКА',
+      ar: 'بطاقة محمية',
+      ja: '保護された名刺',
+      hi: 'सुरक्षित कार्ड'
+    },
+    {
+      en: 'JOYBUY sales team', zh: 'JOYBUY 销售团队头像',
+      es: 'Equipo de ventas de JOYBUY', fr: 'Équipe commerciale JOYBUY',
+      de: 'JOYBUY Vertriebsteam', pt: 'Equipe de vendas JOYBUY',
+      ru: 'Отдел продаж JOYBUY', ar: 'فريق مبيعات JOYBUY',
+      ja: 'JOYBUY 営業チーム', hi: 'JOYBUY सेल्स टीम'
     }
   ];
 

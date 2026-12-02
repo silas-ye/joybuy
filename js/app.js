@@ -597,6 +597,7 @@
   /* ---------------- 语言切换 ---------------- */
   var LANG_KEY = 'card:lang';
   var originalTexts = new WeakMap();
+  var originalAttrs = new WeakMap();
 
   function collectTextNodes() {
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
@@ -644,6 +645,19 @@
       var key = source.trim();
       var hit = extra[key] || base[key];
       node.nodeValue = hit ? source.replace(key, function () { return hit; }) : source;
+    });
+    /* 属性文案（placeholder / alt）也要跟着切换，否则多语言下仍露中文 */
+    Array.prototype.forEach.call(document.querySelectorAll('[placeholder], [alt]'), function (el) {
+      ['placeholder', 'alt'].forEach(function (attr) {
+        var cur = el.getAttribute(attr);
+        if (!cur || !cur.trim()) return;
+        if (!originalAttrs.has(el)) originalAttrs.set(el, {});
+        var store = originalAttrs.get(el);
+        if (!store[attr]) store[attr] = cur;
+        var src = store[attr];
+        var hit = extra[src] || base[src];
+        if (hit) el.setAttribute(attr, hit);
+      });
     });
     document.documentElement.lang = code;
     document.documentElement.dir = (window.I18N && window.I18N.rtl.indexOf(code) >= 0) ? 'rtl' : 'ltr';
