@@ -228,6 +228,10 @@ a { color: inherit; }
 
 .card__main { grid-area: main; min-width: 0; }
 
+/* 网格子项默认 min-width:auto，会按"最宽不可断内容"撑破卡片（长号码/邮箱） */
+.card > * { min-width: 0; }
+
+
 /* 联系卡：并入身份卡的首屏区域 */
 .hero__contacts {
   grid-area: contacts;
@@ -1040,7 +1044,11 @@ a { color: inherit; }
 }
 
 @media (max-width: 519px) {
-  .qcard__value { font-size: 15.5px; }
+  /* fr 轨道的隐式最小尺寸是 auto，会被长号码撑破；显式 minmax(0,1fr) 才能收缩 */
+  .quote__cards, #quoteCards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qcard { min-width: 0; }
+  .qcard__value { font-size: 15.5px; flex-basis: auto; overflow-wrap: anywhere; }
+  .qcard__label { letter-spacing: 0.06em; }
   .qcard { padding: 10px 11px 11px; gap: 7px; }
   /* 小屏头像更小，年份章缩小并外移，避免压住橙色环 */
   .ident__stamp { right: -10px; bottom: -7px; padding: 2px 6px; font-size: 8px; }
@@ -1410,4 +1418,11 @@ a { color: inherit; }
   .qcard, .qcard--todo {
     background: rgba(237, 227, 204, 0.085);
   }
+}
+
+/* 小屏：四格改成单列，长号码与邮箱都不会再被挤断 */
+@media (max-width: 519px) {
+  .quote__cards, #quoteCards { grid-template-columns: 1fr; }
+  .qcard--full { grid-column: auto; }
+  .qcard--full .qcard__value { overflow-wrap: normal; }
 }

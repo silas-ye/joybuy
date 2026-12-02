@@ -262,7 +262,8 @@
       },
       { label: 'WECHAT', icon: 'chat', value: c.wechat || '', action: '', copy: c.wechat || '', canCopy: true },
       {
-        label: 'EMAIL', icon: 'mail', action: 'Write', canCopy: true,
+        /* 邮箱通常最长，小屏占满两列，避免在 @ 之后被强行断行 */
+        label: 'EMAIL', icon: 'mail', action: 'Write', canCopy: true, full: true,
         value: c.email || '',
         href: c.email ? 'mailto:' + c.email : '',
         copy: c.email || '',
@@ -282,7 +283,8 @@
 
     cards.forEach(function (item) {
       var todo = !item.value;
-      var card = el('article', 'qcard' + (item.wide ? ' qcard--wide' : '') + (todo ? ' qcard--todo' : ''));
+      var card = el('article', 'qcard' + (item.wide ? ' qcard--wide' : '') +
+        (item.full ? ' qcard--full' : '') + (todo ? ' qcard--todo' : ''));
 
       var head = el('div', 'qcard__head');
       head.appendChild(el('span', 'qcard__label', item.label));
